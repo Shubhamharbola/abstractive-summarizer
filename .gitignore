@@ -1,0 +1,9 @@
+# .gitignore
+model/
+venv/
+__pycache__/
+my_finetuned_model/
+*.pt
+*.safetensors
+*.bin
+*.pth
